@@ -46,6 +46,10 @@ It is possible to create your own custom experiences using the data provided by 
 </html>
 ```
 
+## Using Heat.js
+
+See [`heat.js`](https://github.com/scottgarner/Heat/blob/master/js/heat.js) in this repository for a more robust client implementation in JS.
+
 ## Sample Payload
 
 The click data payload is outlined below.
