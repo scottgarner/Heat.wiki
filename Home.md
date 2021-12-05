@@ -8,7 +8,7 @@ The front-end interface for viewers is extremely simple. Viewers simply move a s
 
 ### Presets
 
-A range of simple presets for Heat are available at [heat.j38.net](https://heat.j38.net/). By default, these demos point to my Twitch channel, [Scott Made This](https://www.twitch.tv/scottmadethis). To point to a channel of your choosing, use one of the following methods.
+A range of [simple presets for Heat](https://heat.j38.net/) are available. By default, these demos point to my Twitch channel, [Scott Made This](https://www.twitch.tv/scottmadethis). To point to a channel of your choosing, use one of the following methods.
 
 1. Clicking the "Browse Overlays" button in the Heat Extension Configuration page on Twitch will automatically append your channel id to the URL.
 
