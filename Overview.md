@@ -15,3 +15,5 @@ A range of simple presets for Heat are available at [heat.j38.net](https://heat.
 2. Alternatively, you can manually pass a numeric channel id as part of the query string. For example: `https://heat.j38.net/heatmap/?channel=97032862`
 
 #### Custom Experiences
+
+Heat uses a simple websocket-based protocol for routing click data from viewers to the broadcaster. Visit [Custom Experiences](https://github.com/scottgarner/Heat/wiki/Custom-Experiences) to learn more.
