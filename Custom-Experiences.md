@@ -2,7 +2,7 @@ It is possible to create your own custom experiences using the data provided by 
 
 ## Vanilla JS Example
 
-```javascript
+```html
 <!DOCTYPE html>
 <html>
 
