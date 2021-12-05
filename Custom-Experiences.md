@@ -2,41 +2,44 @@ It is possible to create your own custom experiences using the data provided by 
 
 ```javascript
 <!DOCTYPE html>
-<html lang="en">
+<html>
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta http-equiv="X-UA-Compatible" content="ie=edge">
-        <title>Heat Hello World</title>
-    </head>
+<head>
+    <title>Hello World</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
 
-    <body>
+<body>
+    <!-- Container for incoming Heat data. -->
+    <pre id="data">Waiting for data.</pre>
 
-        <!--First, make sure socket.io is available to your project.-->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/2.2.0/socket.io.js"></script>
+    <script>
+        // Twitch channel ID for ScottMadeThis.
+        // Replace with your own channel ID.
+        const channel = 97032862;
 
-        <script>
+        // Connect to the Heat back-end.
+        let url = `wss://heat-api.j38.net/channel/${channel}`;
+        let ws = new WebSocket(url);
 
-            // Next, create a socket.io connection to heat-ebs.j38.net.
-            const socket = io('wss://heat-ebs.j38.net/');
+        // Connection successful. 
+        ws.addEventListener('open', () => {
+            console.log(`Connection open to Heat API server, channel ${channel}.`);
+        });
 
-            // Once connected, join a Twitch channel with your numeric channel id.
-            socket.on('connect', () => {
-                socket.emit("channel", 97032862);
-            });
+        // Message received.
+        ws.addEventListener('message', (message) => {
+            // Parse message data.
+            let data = JSON.parse(message.data);
 
-            // Now, listen for click events.
-            socket.on('click', (data) => {
-                const clickData = JSON.parse(data);
+            // Write to console.
+            console.log(data);
 
-                // Finally, use the click coordinates to create your experience.
-                console.log(clickData.x, clickData.y);
-            });
-
-        </script>
-
-    </body>
+            // Display in the DOM.
+            document.getElementById('data').innerText = JSON.stringify(data, null, ' ');
+        });
+    </script>
+</body>
 
 </html>
 ```
@@ -45,7 +48,8 @@ The click data payload is outlined below.
 
 ```javascript
 {
-    id: "U97032862",    // Opaque User ID for viewer.
+    type: "click",      // Message type, currently either "click" or "system".
+    id: "U97032862",    // User ID for viewer, which may be Anonymous, Opaque or a real Twitch user ID.
     x: "0.354",         // Normalized X coordinate.
     y: "0.736"          // Normalized Y coordinate.
 }
