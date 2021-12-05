@@ -52,8 +52,6 @@ See [`heat.js`](https://github.com/scottgarner/Heat/blob/master/js/heat.js) in t
 
 ## Sample Payload
 
-The click data payload is outlined below.
-
 ```javascript
 {
     type: "click",      // Message type, currently either "click" or "system".
