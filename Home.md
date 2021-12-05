@@ -6,7 +6,7 @@ The front-end interface for viewers is extremely simple. Viewers simply move a s
 
 ## Broadcaster Interface
 
-### Presets
+### Preset Experiences
 
 A range of [simple presets for Heat](https://heat.j38.net/) are available. By default, these presets point to my Twitch channel, [Scott Made This](https://www.twitch.tv/scottmadethis). To point to a channel of your choosing, use one of the following methods.
 
@@ -16,7 +16,7 @@ A range of [simple presets for Heat](https://heat.j38.net/) are available. By de
 
 ### Custom Experiences
 
-Heat uses a simple websocket-based protocol for routing click data from viewers to the broadcaster. Visit [Custom Experiences](https://github.com/scottgarner/Heat/wiki/Custom-Experiences) to learn more.
+Heat uses a simple websocket-based protocol for routing click data from viewers to the broadcaster. Visit [Custom Experiences](https://github.com/scottgarner/Heat/wiki/Custom-Experiences) to learn more about creating your own custom Heat experiences.
 
 ## Other Repositories
 
