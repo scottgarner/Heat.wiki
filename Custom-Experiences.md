@@ -1,5 +1,7 @@
 It is possible to create your own custom experiences using the data provided by Heat. Below is a minimal example in javascript.
 
+## Vanilla JS Example
+
 ```javascript
 <!DOCTYPE html>
 <html>
@@ -43,6 +45,8 @@ It is possible to create your own custom experiences using the data provided by 
 
 </html>
 ```
+
+## Sample Payload
 
 The click data payload is outlined below.
 
