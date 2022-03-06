@@ -2,7 +2,7 @@ It is possible to create your own custom experiences using the data provided by 
 
 ## Legacy Warning!
 
-Legacy connections to Heat using `https://heat-ebs.j38.net/` with socket.io or websockets **are no longer supported**. That endpoint will be removed January 31, 2022. Please connect to Heat through `https://heat-api.j38.net/` using websockets only as described below.
+Legacy connections to Heat using `https://heat-ebs.j38.net/` with socket.io or websockets **are no longer supported**. That endpoint was removed March 5, 2022. Please connect to Heat through `https://heat-api.j38.net/` using websockets only as described below.
 
 ## Vanilla JS Example
 
