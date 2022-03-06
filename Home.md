@@ -1,1 +1,3 @@
-Heat is a [Twitch Extension](https://help.twitch.tv/customer/portal/articles/2861187-how-to-use-extensions) for user engagement. It works by routing user clicks on the Twitch video player to the broadcaster as raw coordinate data. This data can be used with [preexisting demos](https://github.com/scottgarner/Heat/wiki/Using-Demos) or to [create new experiences](https://github.com/scottgarner/Heat/wiki/Custom-Experiences).
+Heat is a [Twitch Extension](https://help.twitch.tv/customer/portal/articles/2861187-how-to-use-extensions) for user engagement. It works by routing user clicks on the Twitch video player to the broadcaster as raw coordinate data. This data can be used with [[preexisting demos|Overview#preset-experiences]] or to [[create new experiences|Custom-Experiences]].
+
+For help with Heat, please visit the [Discord](https://discord.gg/GtAffRP).
